@@ -1,0 +1,17 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title> GAMING Registration</title>
+</head>
+<body align="center">
+<label>Name:</label>
+<textarea></textarea><br><br>
+<label>Phno:</label>
+<textarea></textarea><br><br>
+<label>e-mail:</label>
+<textarea></textarea><br><br>
+<label>GAME ID:</label>
+<textarea></textarea><br><br>
+<button>Register</button>
+</body>
+</html>
